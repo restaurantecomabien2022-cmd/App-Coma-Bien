@@ -1,0 +1,7 @@
+{
+  "name": "Aplicacion",
+  "description": "Sistema de gestión de tareas y estandarización operativa para restaurantes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
